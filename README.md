@@ -277,6 +277,7 @@ Entries marked with `*` are especially beginner-friendly.
 - [GitHub Trending](https://github.com/trending) - Daily and weekly list of repositories gaining momentum.
 - [GitHub Explore](https://github.com/explore) - Collections of notable projects and emerging topics.
 - [Track Awesome List](https://www.trackawesomelist.com) - Index of updated awesome lists for ongoing resource discovery.
+- [HotRepo New Repositories](https://hotrepo.ai/trending/new) - Ranks GitHub repositories created in the last seven days by hourly star growth over an observed window of up to 24 hours.
 
 ## System Design
 
