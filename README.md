@@ -226,6 +226,7 @@ Entries marked with `*` are especially beginner-friendly.
 - [Codex](https://github.com/openai/codex) - Open source coding agent from OpenAI for terminal-based development tasks.
 - [JetBrains AI Assistant](https://www.jetbrains.com/ai) - Integrated assistant features for JetBrains IDE workflows.
 - [Tabby](https://tabbyml.com) - Open source self-hosted coding assistant for private codebases.
+- [PdfWord](https://pdfwordtools.pages.dev) - Free set of 61 browser-based PDF tools, including an AI design-to-code tool that turns PDF wireframes into HTML and CSS.
 
 ## Productivity and Workflow Tools
 
