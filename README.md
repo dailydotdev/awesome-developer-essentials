@@ -239,8 +239,8 @@ Entries marked with `*` are especially beginner-friendly.
 - [Interconnects](https://www.interconnects.ai) - In-depth analysis of language model training, open models, and AI policy.
 - [Hugging Face Blog](https://huggingface.co/blog) - Tutorials and release notes on open models, datasets, and machine learning libraries.
 - [How to Keep Up with AI as a Developer](https://daily.dev/blog/ai-keep-up-guide-for-developers) - Practical guide to following AI changes without drowning in noise.
-- [Stay Relevant as a Developer with AI](https://daily.dev/blog/stay-relevant-as-a-developer-with-ai) - Guide to the skills and habits that keep developers valuable as AI tools spread.
-- [What Software Engineers Should Focus On in the AI Era](https://daily.dev/blog/what-software-engineers-should-focus-on-ai-era) - Overview of where to invest learning time as coding assistants take on more work.
+- [How to Stay Relevant as a Developer in the Age of AI](https://daily.dev/blog/stay-relevant-as-a-developer-with-ai) - Guide to the skills and habits that keep developers valuable as AI tools spread.
+- [What Should Software Engineers Focus On in the AI Era](https://daily.dev/blog/what-software-engineers-should-focus-on-ai-era) - Overview of where to invest learning time as coding assistants take on more work.
 
 ## Productivity and Workflow Tools
 
@@ -385,8 +385,8 @@ Entries marked with `*` are especially beginner-friendly.
 - [On Being a Senior Engineer](https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/) - Classic essay on the behaviors that define a mature senior engineer.
 - [Engineering Ladders](https://www.engineeringladders.com) - Open framework for mapping engineering career levels and growth expectations.
 - [How to Think Like a Senior Engineer](https://daily.dev/blog/senior-engineer-how-to-think-mindset-guide) - Guide to the mindset shifts behind senior-level engineering decisions.
-- [How Senior and Staff Engineers Stay Current](https://daily.dev/blog/how-senior-staff-engineers-stay-current) - How experienced engineers filter information and keep their skills sharp.
-- [Learn Coding Beyond Tutorials](https://daily.dev/blog/learn-coding-beyond-tutorials-practical-guide) - Practical guide to moving from tutorials to building real projects.
+- [How Senior and Staff Engineers Actually Stay Current](https://daily.dev/blog/how-senior-staff-engineers-stay-current) - How experienced engineers filter information and keep their skills sharp.
+- [How to Learn Coding Beyond Tutorials](https://daily.dev/blog/learn-coding-beyond-tutorials-practical-guide) - Practical guide to moving from tutorials to building real projects.
 
 ## Developer Profile and Portfolio
 
