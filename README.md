@@ -332,6 +332,7 @@ Entries marked with `*` are especially beginner-friendly.
 - [Topcoder](https://www.topcoder.com) - Competitive programming and challenge platform.
 - [CodeChef](https://www.codechef.com) - Contest-based problem solving platform for algorithm practice.
 - [CodinGame](https://www.codingame.com) - Problem-solving platform with game-style programming challenges.
+- [DiffDojo](https://diffdojo.com) - Code review practice on realistic pull requests with planted bugs, graded on what you catch.
 
 ## Contributing to Open Source
 
