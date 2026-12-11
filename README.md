@@ -226,6 +226,7 @@ Entries marked with `*` are especially beginner-friendly.
 - [Codex](https://github.com/openai/codex) - Open source coding agent from OpenAI for terminal-based development tasks.
 - [JetBrains AI Assistant](https://www.jetbrains.com/ai) - Integrated assistant features for JetBrains IDE workflows.
 - [Tabby](https://tabbyml.com) - Open source self-hosted coding assistant for private codebases.
+- [Super Agent](https://super-agent.team/) - Always-on agent that runs Claude Code or Codex across all your computers, controlled from web, phone, WeChat or Telegram.
 
 ## Productivity and Workflow Tools
 
