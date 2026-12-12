@@ -378,6 +378,7 @@ Entries marked with `*` are especially beginner-friendly.
 - [Bento](https://bento.me) - Link-in-bio profiles used by developers to present work and social links.
 - [GitHub Profile README Generator](https://rahuldkjain.github.io/gh-profile-readme-generator) - Tooling for generating profile README sections and badges.
 - [Shields.io](https://shields.io) - Badge generator commonly used to present activity and project status on profiles.
+- [AutoHorse](https://autohorse.top/en/guides/github-readme-stats-alternative) - Edge-cached GitHub README profile and repository SVG spec-sheet cards in four themes with zero rate-limits.
 
 ## Books
 
