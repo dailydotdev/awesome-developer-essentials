@@ -19,6 +19,7 @@ Entries marked with `*` are especially beginner-friendly.
 - [Browser Extensions](#browser-extensions)
 - [Code Editors and IDEs](#code-editors-and-ides)
 - [AI Coding Assistants](#ai-coding-assistants)
+- [Staying Current with AI](#staying-current-with-ai)
 - [Productivity and Workflow Tools](#productivity-and-workflow-tools)
 - [API Tools and Testing](#api-tools-and-testing)
 - [Tool Discovery Platforms](#tool-discovery-platforms)
@@ -27,6 +28,7 @@ Entries marked with `*` are especially beginner-friendly.
 - [Coding Practice and Challenges](#coding-practice-and-challenges)
 - [Contributing to Open Source](#contributing-to-open-source)
 - [Job Boards and Career Platforms](#job-boards-and-career-platforms)
+- [Career Growth](#career-growth)
 - [Developer Profile and Portfolio](#developer-profile-and-portfolio)
 - [Books](#books)
 - [See Also](#see-also)
@@ -179,7 +181,7 @@ Entries marked with `*` are especially beginner-friendly.
 
 *Extensions that turn your browser into a developer productivity tool.*
 
-- [daily.dev Extension](https://api.daily.dev/get) - Browser extension for Chrome, Firefox, and Edge that replaces the new tab page with a personalized developer news feed.
+- [daily.dev Extension](https://api.daily.dev/get) - Browser extension for Chrome and Edge that replaces the new tab page with a personalized developer news feed.
 - [React Developer Tools](https://chromewebstore.google.com/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi) - Inspects React component trees and state in the browser.
 - [Redux DevTools](https://chromewebstore.google.com/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd) - Tracks Redux actions and state transitions for debugging.
 - [Wappalyzer](https://chromewebstore.google.com/detail/wappalyzer-technology-pro/gppongmhjkpfnbhagpmjfkannfbllamg) - Detects technologies used by websites.
@@ -226,6 +228,19 @@ Entries marked with `*` are especially beginner-friendly.
 - [Codex](https://github.com/openai/codex) - Open source coding agent from OpenAI for terminal-based development tasks.
 - [JetBrains AI Assistant](https://www.jetbrains.com/ai) - Integrated assistant features for JetBrains IDE workflows.
 - [Tabby](https://tabbyml.com) - Open source self-hosted coding assistant for private codebases.
+
+## Staying Current with AI
+
+*Sources that track what AI changes for working developers, without the hype.*
+
+- [Latent Space](https://www.latent.space) - Newsletter and podcast on AI engineering, covering models, agents, and tooling for builders.
+- [TLDR AI](https://tldr.tech/ai) - Daily five-minute digest of AI research, product launches, and developer tools.
+- [The Batch](https://www.deeplearning.ai/the-batch/) - Weekly AI newsletter from DeepLearning.AI on research and industry news.
+- [Interconnects](https://www.interconnects.ai) - In-depth analysis of language model training, open models, and AI policy.
+- [Hugging Face Blog](https://huggingface.co/blog) - Tutorials and release notes on open models, datasets, and machine learning libraries.
+- [How to Keep Up with AI as a Developer](https://daily.dev/blog/ai-keep-up-guide-for-developers) - Practical guide to following AI changes without drowning in noise.
+- [How to Stay Relevant as a Developer in the Age of AI](https://daily.dev/blog/stay-relevant-as-a-developer-with-ai) - Guide to the skills and habits that keep developers valuable as AI tools spread.
+- [What Should Software Engineers Focus On in the AI Era](https://daily.dev/blog/what-software-engineers-should-focus-on-ai-era) - Overview of where to invest learning time as coding assistants take on more work.
 
 ## Productivity and Workflow Tools
 
@@ -363,6 +378,16 @@ Entries marked with `*` are especially beginner-friendly.
 - [Y Combinator Jobs](https://www.ycombinator.com/jobs) - Startup job board for YC-backed companies.
 - [Remotive Software Development Jobs](https://remotive.com/remote-jobs/software-development) - Remote developer job board with role categorization.
 
+## Career Growth
+
+*Guides for moving from junior to senior and staying technical as you grow.*
+
+- [On Being a Senior Engineer](https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/) - Classic essay on the behaviors that define a mature senior engineer.
+- [Engineering Ladders](https://www.engineeringladders.com) - Open framework for mapping engineering career levels and growth expectations.
+- [How to Think Like a Senior Engineer](https://daily.dev/blog/senior-engineer-how-to-think-mindset-guide) - Guide to the mindset shifts behind senior-level engineering decisions.
+- [How Senior and Staff Engineers Actually Stay Current](https://daily.dev/blog/how-senior-staff-engineers-stay-current) - How experienced engineers filter information and keep their skills sharp.
+- [How to Learn Coding Beyond Tutorials](https://daily.dev/blog/learn-coding-beyond-tutorials-practical-guide) - Practical guide to moving from tutorials to building real projects.
+
 ## Developer Profile and Portfolio
 
 *Tools for showcasing your developer activity and building a professional profile.*
@@ -415,4 +440,4 @@ Please read the [contribution guidelines](contributing.md) before submitting a p
 
 ## Last Verified
 
-2026-11
+2026-12
