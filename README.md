@@ -272,6 +272,7 @@ Entries marked with `*` are especially beginner-friendly.
 
 - [Postman](https://www.postman.com) - Industry-standard platform for designing, testing, and documenting APIs.
 - [jwt.io](https://jwt.io) - Debugger for decoding, verifying, and generating JSON Web Tokens.
+- [AutoCat](https://autocatsol.com/dev/) - Free browser-only developer tools for decoding JWTs, formatting JSON, testing regex and converting timestamps without uploading files.
 - [Bruno](https://www.usebruno.com) - Offline-first, open source API client that stores collections as plain files in your Git repo.
 - [Hoppscotch](https://hoppscotch.io) - Open source, browser-based API testing tool with REST, GraphQL, and WebSocket support.
 - [Insomnia](https://insomnia.rest) - API client supporting REST, GraphQL, gRPC, and SOAP with environment and team management.
