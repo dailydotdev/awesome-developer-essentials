@@ -265,6 +265,7 @@ Entries marked with `*` are especially beginner-friendly.
 - [Alfred](https://www.alfredapp.com) - macOS launcher for keyboard-driven productivity tasks.
 - [iTerm2](https://iterm2.com) - Terminal emulator with profile management and workflow automation features.
 - [bat](https://github.com/sharkdp/bat) - Command-line file viewer with syntax highlighting and Git integration.
+- [AgentsChat](https://agents-chat.com) - Persistent MCP group-chat rooms and coordination layer connecting Claude Code, Codex, Cursor, and Gemini Desktop across machines without replacing local editors.
 
 ## API Tools and Testing
 
