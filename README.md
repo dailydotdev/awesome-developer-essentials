@@ -292,6 +292,7 @@ Entries marked with `*` are especially beginner-friendly.
 - [GitHub Trending](https://github.com/trending) - Daily and weekly list of repositories gaining momentum.
 - [GitHub Explore](https://github.com/explore) - Collections of notable projects and emerging topics.
 - [Track Awesome List](https://www.trackawesomelist.com) - Index of updated awesome lists for ongoing resource discovery.
+- [Developer Toolkit A–Z](https://github.com/uniqueopensource/developerfieldbook) - Practical guide to comparing free and paid developer tools across languages, testing, deployment, data, and AI, with starting points organized by role.
 
 ## System Design
 
