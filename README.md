@@ -238,6 +238,7 @@ Entries marked with `*` are especially beginner-friendly.
 - [The Batch](https://www.deeplearning.ai/the-batch/) - Weekly AI newsletter from DeepLearning.AI on research and industry news.
 - [Interconnects](https://www.interconnects.ai) - In-depth analysis of language model training, open models, and AI policy.
 - [Hugging Face Blog](https://huggingface.co/blog) - Tutorials and release notes on open models, datasets, and machine learning libraries.
+- [Firsthand.today](https://firsthand.today) - Daily board of first-hand AI practice from Hacker News, Reddit, blogs, and X, with distilled comment takeaways. Optional weekly or daily email digest.
 - [How to Keep Up with AI as a Developer](https://daily.dev/blog/ai-keep-up-guide-for-developers) - Practical guide to following AI changes without drowning in noise.
 - [How to Stay Relevant as a Developer in the Age of AI](https://daily.dev/blog/stay-relevant-as-a-developer-with-ai) - Guide to the skills and habits that keep developers valuable as AI tools spread.
 - [What Should Software Engineers Focus On in the AI Era](https://daily.dev/blog/what-software-engineers-should-focus-on-ai-era) - Overview of where to invest learning time as coding assistants take on more work.
