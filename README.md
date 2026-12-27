@@ -244,9 +244,9 @@ Entries marked with `*` are especially beginner-friendly.
 
 ## Productivity and Workflow Tools
 
-- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
-
 *Daily tools for staying organized, managing tasks, and working faster in the terminal.*
+
+- [BloodKit](https://github.com/z99wE/BloodKit) - CLI and GitHub Action that packages Blood code as WebAssembly npm modules with JS/TS bindings, ABI compatibility checks, Vite integration, and CI release validation (MIT).
 
 - [Docker](https://www.docker.com) - Platform for developing, shipping, and running applications in containers.
 - [Homebrew](https://brew.sh) - The missing package manager for macOS (and Linux).
