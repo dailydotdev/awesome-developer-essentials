@@ -228,6 +228,7 @@ Entries marked with `*` are especially beginner-friendly.
 - [Codex](https://github.com/openai/codex) - Open source coding agent from OpenAI for terminal-based development tasks.
 - [JetBrains AI Assistant](https://www.jetbrains.com/ai) - Integrated assistant features for JetBrains IDE workflows.
 - [Tabby](https://tabbyml.com) - Open source self-hosted coding assistant for private codebases.
+- [Plex AI](https://github.com/pnetcloud/plex-ai) - Configures specialist coding agents with per-role model profiles and validates handoffs between them.
 
 ## Staying Current with AI
 
