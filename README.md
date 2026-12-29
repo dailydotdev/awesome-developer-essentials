@@ -200,6 +200,7 @@ Entries marked with `*` are especially beginner-friendly.
 
 - [Visual Studio Code](https://code.visualstudio.com) - Extensible editor for general software development workflows.
 - [Cursor](https://www.cursor.com) - AI-native editor for code navigation and refactoring tasks.
+- [Alook](https://alook.ai) - Open-source (Apache-2.0) team and community chat workspace where developers collaborate with local coding agents (Claude Code, Codex, OpenCode, Cursor CLI) in shared channels.
 - [Zed](https://zed.dev) - Fast collaborative editor built for low-latency editing.
 - [Neovim](https://neovim.io) - Modern Vim-based editor with plugin-driven customization.
 - [Vim](https://www.vim.org) - Modal text editor with a large ecosystem and long-term stability.
