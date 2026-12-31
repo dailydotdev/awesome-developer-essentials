@@ -329,6 +329,7 @@ Entries marked with `*` are especially beginner-friendly.
 - [edX Computer Science](https://www.edx.org/learn/computer-science) - Academic and professional courses across core computer science topics.
 - [MIT OpenCourseWare](https://ocw.mit.edu) - Open university course materials for foundational computer science study.
 - [Coddy](https://coddy.tech) - Interactive programming lessons with browser-based coding exercises and AI hints.
+- [LearnPath](https://learnwithpath.com) - Learning paths built from YouTube lessons, with a quiz written from each video.
 
 ## Coding Practice and Challenges
 
