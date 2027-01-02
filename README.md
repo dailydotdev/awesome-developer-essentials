@@ -253,6 +253,7 @@ Entries marked with `*` are especially beginner-friendly.
 - [Obsidian](https://obsidian.md) - Markdown-first personal knowledge base for technical notes.
 - [Excalidraw](https://excalidraw.com) - Virtual whiteboard for sketching hand-drawn-like diagrams.
 - [Raycast](https://www.raycast.com) - Command launcher for automating macOS developer workflows.
+- [NotchNook Pro](https://notchnook.pro/) - macOS notch panel for monitoring live Claude Code and Codex agent status.
 - [Warp](https://www.warp.dev) - Terminal with modern command UX and collaboration features.
 - [fzf](https://github.com/junegunn/fzf) - Command-line fuzzy finder that integrates with shell history, file navigation, and any list.
 - [ripgrep](https://github.com/BurntSushi/ripgrep) - Fast grep alternative that respects `.gitignore`; used inside VS Code's search engine.
